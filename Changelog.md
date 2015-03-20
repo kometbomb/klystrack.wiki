@@ -12,6 +12,9 @@ See [the road map](RoadMap.md) for future plans.
   * Organya (.org, Cave Story) import
   * Sample data editor/mangler
   * CAT-O-METER!
+  * SID import (Rob Hubbard)
+  * Song statistics
+  * Etc.
 
 # 1.5.4 #
 
