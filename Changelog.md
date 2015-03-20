@@ -14,6 +14,8 @@ See [the road map](RoadMap.md) for future plans.
   * CAT-O-METER!
   * SID import (Rob Hubbard)
   * Song statistics
+  * FM synthesis
+  * Custom and random wave generator
   * Etc.
 
 # 1.5.4 #
