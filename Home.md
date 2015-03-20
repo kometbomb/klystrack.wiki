@@ -1,5 +1,3 @@
-![http://klystrack.googlecode.com/svn/trunk/doc/KlystrackGCLogo.png](http://klystrack.googlecode.com/svn/trunk/doc/KlystrackGCLogo.png)
-
  _Join the **[Super Official klystrack Facebook Page](http://www.facebook.com/klystrack)** and see what new stuff is being added to klystrack. Also, @kometbomb and #klystrack_
 
 
@@ -21,13 +19,11 @@ You'll want to download these work-in-progress builds, they work very well and h
 [klystrack-nightly-1309-win32.zip](https://dl.dropboxusercontent.com/u/1190319/klystrack-nightly-1309-win32.zip) (Windows 32-bit)
 [Klystrack\_1.6.0-1270.dmg](https://dl.dropboxusercontent.com/u/1190319/Klystrack_1.6.0-1270.dmg) (OSX) -- [very old builds are here](https://code.google.com/p/klystrack/downloads/list), in case you need them
 
-Use [libksnd.dll](https://dl.dropboxusercontent.com/u/1190319/libksnd.zip) to playback tunes in your own programs. Refer to [this tutorial](https://code.google.com/p/klystron/wiki/libksnd) how it works. Spoiler: it's very easy.
-
+Use [libksnd.dll](https://dl.dropboxusercontent.com/u/1190319/libksnd.zip) to playback tunes in your own programs. Refer to [this tutorial](https://github.com/kometbomb/klystron/wiki/libksnd) how it works. Spoiler: it's very easy.
 
 ---
 
-
-_**klystrack**_ is a little _chiptune composing tool_ that uses _[klystron](http://code.google.com/p/klystron/)_. It is comparable to AHX on the Amiga.
+_**klystrack**_ is a little _chiptune composing tool_ that uses _[klystron](https://github.com/kometbomb/klystron/)_. It is comparable to AHX on the Amiga.
 
 **[klystrack tunes on Youtube](http://www.youtube.com/view_play_list?p=F71499799706C85A)** - **[Also on SoundCloud](http://soundcloud.com/groups/klystrack-groupies)**
 
@@ -38,13 +34,13 @@ _**klystrack**_ is a little _chiptune composing tool_ that uses _[klystron](http
 ## Wanted ##
 
   * Cool example tunes
-  * Anyone is welcome to [suggest new features](http://code.google.com/p/klystrack/issues/entry)
+  * Anyone is welcome to [suggest new features](https://github.com/kometbomb/klystrack/issues)
 
 The synth and player routines are designed for creating 8-bit style music and sound effects to be used in games using the _klystron_ (SDL) game engine.
 
 Alternatively, the routines can be easily used with any other framework and/or sound library that gives direct access to the output wave buffer. This makes _klystrack_ (and the audio side of _klystron_) a useful sound tool for retro-styled and otherwise size-constrained games.
 
-Read more about the [features](Features.md).
+Read more about the [[features]].
 
 
 
