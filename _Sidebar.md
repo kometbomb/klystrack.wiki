@@ -1,4 +1,3 @@
-[[Home]]
 *Preface*
 * [Introduction to trackers](IntroductionToTrackers)
 * [[Features]]
