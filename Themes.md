@@ -1,18 +1,8 @@
-
-
-In the trunk, the `theme/Default` directory contains the basic files needed for a theme. The two font directories need to be bundled into font files and all the files need to be bundled into one theme file. This can be automatized with the DIY kit (see below.)
+In the master branch, the `theme/Default` directory contains the basic files needed for a theme. The two font directories need to be bundled into font files and all the files need to be bundled into one theme file (using [makebundle](https://github.com/kometbomb/klystron/wiki/CreatingBundles)). This can be automatized with the DIY kit (see below.)
 
 # DIY kit #
 
-**This is Windows-only but if you compile makebundle and follow the steps in `pack.bat`, you can do this on any platform**
-
-**Note:** Please check you have the latest default theme files [located in trunk](http://code.google.com/p/klystrack/source/browse/trunk/themes/Default/).
-
-  1. Download [this ZIP archive](http://code.google.com/p/klystrack/downloads/detail?name=klystrack-DIY-theme-kit.zip&can=2&q=) and unzip to e.g. `C:\temp`.
-  1. Edit the files in `C:\temp\Default\*` as you see fit
-  1. After editing, run `pack.bat` to pack the theme as `C:\temp\my_theme`.
-
-You can then drop `my_theme` in the klystrack `res` directory and load it from the menu.
+Use this [theme kit](https://github.com/kometbomb/klystrack-theme-kit/releases) to easily create new themes based on the Default theme. It's as easy as editing a few image files, and then double-clicking on a batch file that does the bundling for you.
 
 # Theme file contents #
 
@@ -53,6 +43,6 @@ The actual width of the bar will be the image width divided by two (since half o
 
 ## logo.bmp ##
 
-## 8x8.fnt, 7x6.fnt ##
+## 8x8.fnt, 7x6.fnt, tiny ##
 
-The fonts can be changed but it is recommended that they have the same dimensions as the originals. Refer to the klystron manual for more information on the font file format.
+The fonts can be changed but it is recommended that they have the same dimensions as the originals and that at least the 8x8 font is fixed width. Refer to the klystron manual for [more information](https://github.com/kometbomb/klystron/wiki/Fonts) on the font file format.
