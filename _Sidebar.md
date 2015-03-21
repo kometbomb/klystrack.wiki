@@ -10,6 +10,7 @@
 
 *How to use klystrack*
 * [Example workflow](WorkFlow)
+* [[Tutorials]]
 
 *Editors*
 * [Instrument editor](InstrumentEditor)
@@ -28,7 +29,6 @@
 * [Importing modules](ModuleImport)
 * [Importing SIDs](ImportingSIDs)
 * [[Tweaks]]
-* [[Tutorials]]
 * [[FAQ]]
 
 *Developers*
