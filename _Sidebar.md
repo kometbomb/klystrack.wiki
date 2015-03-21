@@ -14,6 +14,7 @@
 *Editors*
 * [Instrument editor](InstrumentEditor)
 * [Pattern editor](PatternEditor)
+* [[Commands]]
 * [Sequence editor](SequenceEditor)
 * [[Wavetable]]
 * [[Effects]]
@@ -25,7 +26,7 @@
 
 *The rest*
 * [Importing modules](ModuleImport)
-* [[Commands]]
+* [Importing SIDs](ImportingSIDs)
 * [[Tweaks]]
 * [[Tutorials]]
 * [[FAQ]]
