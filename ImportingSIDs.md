@@ -1,4 +1,4 @@
-The SID file import feature is able to import a handful of Rob Hubbard SID's by scanning the files for the actual song data. Many (if not almost every) Hubbard SID has the note data and the instrument data in a very similar way. The algorithm can find the pattern data in some cases and in some cases you will need to disassemble the song using a tool and enter the addresses by yourself.
+The SID file import feature is able to import a handful of Rob Hubbard SID's by scanning the files for the actual song data. Many (if not almost every) Hubbard SID has the note data and the instrument data in a very similar way. The algorithm can find the pattern data in some cases and in some cases you will need to disassemble the song using a tool and enter the addresses by yourself. If the import dialog shows FFFF as any of the addresses, it means the address could not be deduced and the import will not work correctly.
 
 Some supported SIDs:
 
