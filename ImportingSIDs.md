@@ -1,8 +1,17 @@
 The SID file import feature is able to import a handful of Rob Hubbard SID's by scanning the files for the actual song data. Many (if not almost every) Hubbard SID has the note data and the instrument data in a very similar way. The algorithm can find the pattern data in some cases and in some cases you will need to disassemble the song using a tool and enter the addresses by yourself.
 
+Some supported SIDs:
+
+* Commando.sid
+* Lightforce.sid
+* ACES_II.sid
+* Monty_on_the_Run.sid
+
 The playback routine contained in the SID is not analyzed at all, so only basic instrument features like "arpeggio" (a simple octave arpeggio) and "drum" (rapid portamento down) are supported. This should at least give a general idea which instrument is which - the imported song will need cleanup in any case.
 
 The imported sequence and patterns also need cleaning up: things like portamentos (note slides) and volumes need adjustment so that they sound like the original. Song speed is not read from the SID at all, that also needs manual adjustment.
+
+Sometimes (e.g. Human_Race.sid) the song only uses two channels. This has to be manually set in the import dialog, otherwise the algorithm will try to read extra data for the missing channel.
 
 ## Developers
 
