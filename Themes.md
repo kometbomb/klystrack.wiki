@@ -28,8 +28,8 @@ The hexadecimal number is a RGB value.
 This is the main graphics file. The first row has different bevel (patterned rectangle) styles, the bottom row has button decals. The bevels generally have a 4 pixel wide border and a 8x8 center that is repeated. Everything has to be 16x16.
 
 Here are the horizontal indices (leftmost tile index is zero) for the graphics:
-  * [bevdefs.h](http://code.google.com/p/klystron/source/browse/trunk/src/gui/bevdefs.h)
-  * [mybevdefs.h](http://code.google.com/p/klystrack/source/browse/trunk/src/mybevdefs.h)
+  * [bevdefs.h](https://github.com/kometbomb/klystron/blob/master/src/gui/bevdefs.h)
+  * [mybevdefs.h](https://github.com/kometbomb/klystrack/blob/master/src/mybevdefs.h)
 
 ## vu.bmp ##
 
