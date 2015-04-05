@@ -1,11 +1,14 @@
-/code/klystron
-/code/klystrack}}}
-  # Compile klystron and klystrack (take note you need to compile both projects for e.g. the debug profile with the same compile options - the easiest way to do this is to do "make -C /code/klystrack release", that will compile both projects with the right settings)
-  # In case something crashes, be sure to run "make clean" on both directories and then try again
-  # The klystrack makefile should also compile the needed resource file in {{{res/data}}}
-  # To deploy, do a {{{make zip}}} for klystrack. {{{zip/data}}} should now contain the files needed to run klystrack (including SDL libraries). 
-  # To debug, go to {{{/code/klystrack}}} and do {{{gdb bin.debug/klystrack.exe}}} this is so that klystrack will find the resource file in {{{/code/klystrack/res/data}}}
+Here's how to compile klystrack. You need both the klystrack project and the klystron project (which provides the synth and graphical routines):
 
-klystrack compiles at least on on MinGW (Win32) and Ubuntu (i386). On Windows, you might need the standard UNIX tools like sed, cat and so on.
+    mkdir klystrack-repos
+    cd klystrack-repos
+    git clone https://github.com/kometbomb/klystrack.git
+    git clone https://github.com/kometbomb/klystron.git
+    cd klystrack
+    make 
 
-[http://code.google.com/p/klystrack/issues/detail?id=93 Issue 93] contains some Linux specific compilation help.```
+You now have the main executable in klystrack-repos/klystrack/bin.debug
+
+The theme files you also need are in klystrack-repos/klystrack/res after the make. Depending on the build settings, the res directory has to be copied where the executable is or in /usr/lib/klystrack. On Windows, the first is the default. On Linux, the latter. The keymap directory goes next to the res directory.
+
+You of course also need the suitable SDL2 and SDL2_image development libraries.
