@@ -16,12 +16,16 @@ Files and colors that do not exist in a theme will be taken from the default the
 
 This file contains the text color definitions. The while should contain definitions in the following format, each on its own line:
 
-```
-color_name = 0xffffff
-another_color_name = 0x808080
-```
+    color_name = 0xffffff
+    another_color_name = 0x808080
 
 The hexadecimal number is a RGB value.
+
+You can also define color like this:
+
+    color_name = another_color_name
+
+You can do this only after another_color_name has been defined.
 
 ## bevel.bmp ##
 
