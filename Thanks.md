@@ -1,3 +1,5 @@
+|       |                                                                                      |
+| ----- | -------------------------------------------------------------------------------------|
 | ilkke | graphics, GUI design, example songs (phonkeh.kt, Sprock'n'Sprawl.kt) and instruments |
 | spot | Amiga port, ideas |
 | deltafire | OSX port |
