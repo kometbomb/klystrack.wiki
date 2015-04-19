@@ -12,11 +12,21 @@ The file has one shortcut mapping on each line:
 <FROM> = <TO>
 ```
 
-`FROM` and `TO` are combinations of modifiers (M_prefix) and keypresses (K_ prefix). Generally, Alt, Ctrl and Shift are to be used as modifiers when used in combination with other keys. If e.g. pressing just the right Ctrl does something, it has to be used as a key (K\_RCTRL).
+`FROM` and `TO` are combinations of modifiers (M_prefix) and keypresses (K_ or S_ prefix). Generally, Alt, Ctrl and Shift are to be used as modifiers when used in combination with other keys. If e.g. pressing just the right Ctrl does something, it has to be used as a key (K\_RCTRL).
+
+S_ prefix is used to define keys by the scancode (use the above tool to find out scancodes). The format is as follows:
+
+```
+S_31 = K_x
+```
+
+This would map the key with the scancode 31 (hex) into X keypresses.
 
 Hash (#) can be used for comments.
 
 Valid key definitions can be found in [keytab.c](http://code.google.com/p/klystrack/source/browse/trunk/src/keytab.c). E.g. `KEYDEF(KP_DIVIDE)` (keypad slash/divide) becomes K\_KP\_DIVIDE. `MODDEF(LCTRL)` (left Ctrl) becomes M\_LCTRL.
+
+### Sections
 
 The file is divided in sections so that shortcuts apply globally or to specific editors. The sections are marked as follows:
 
