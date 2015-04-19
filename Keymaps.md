@@ -2,6 +2,8 @@ Keymaps can be used to adjust the keyboard commands to match e.g. Protracker key
 
 Keymap presets are in key subdirectory in the program directory. The directory has a file for each preset, similarly to the [theme](Themes.md)/skin system.
 
+*NEWS:* [A tool for checking scancodes and keysyms](https://dl.dropboxusercontent.com/u/1190319/scancode.zip)
+
 # Format #
 
 The file has one shortcut mapping on each line:
