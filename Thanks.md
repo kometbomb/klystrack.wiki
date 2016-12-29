@@ -8,3 +8,4 @@
 | Jeremy D. Landry | example song (hskv03-rygar\_trance.kt) |
 | major Den  | Theme (Golden\_Brown) |
 | n00bstar/random | example songs (dr.happy.kt, smp\_dpintro.kt, castlevania.kt) |
+| llyode | example song (Ocean Loader III.kt) |
