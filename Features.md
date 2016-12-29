@@ -6,8 +6,10 @@
   * Standard editing features such as [clipboard](Clipboard.md) and [undo](Undo.md)
   * [Sound synthesis](InstrumentEditor.md), no samples required
   * [Wavetable](Wavetable.md) for combining sampled sound and sound synthesis
+  * Waveform generator for generating custom waveforms
   * [Instrument programs](InstrumentEditor#Instrument_program.md) suitable for arpeggio or more complex patches
   * Envelope, ring modulation, filter and more for each channel
-  * Stereo output with wave export
+  * FM synthesis using the wavetable
+  * Stereo output with wave export, export separate tracks for mixing
   * Reverb, distortion, chorus and other [effects](Effects.md)
-  * [Song import](ModuleImport.md) for Protracker, Fasttracker II (with samples), AHX (including instruments) and the Cave Story music format (note data only)
+  * [Song import](ModuleImport.md) for Protracker, Fasttracker II (with samples), AHX (including instruments) and the Cave Story music format
