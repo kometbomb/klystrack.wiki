@@ -12,4 +12,4 @@
   * FM synthesis using the wavetable
   * Stereo output with wave export, export separate tracks for mixing
   * Reverb, distortion, chorus and other [effects](Effects.md)
-  * [Song import](ModuleImport.md) for Protracker, Fasttracker II (with samples), AHX (including instruments) and the Cave Story music format
+  * [Song import](ModuleImport.md) for Protracker, Fasttracker II (with samples), AHX (including instruments), SID (imports earlier Hubbard tunes) and the Cave Story music format
