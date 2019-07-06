@@ -14,6 +14,13 @@ The file has one shortcut mapping on each line:
 
 `FROM` and `TO` are combinations of modifiers (M_prefix) and keypresses (K_ or S_ prefix). Generally, Alt, Ctrl and Shift are to be used as modifiers when used in combination with other keys. If e.g. pressing just the right Ctrl does something, it has to be used as a key (K\_RCTRL).
 
+Note that you might have to use the specific modifier key like so (note how the *left* CTRL and shift keys are used instead of just M_CTRL and M_SHIFT):
+
+```
+M_LCTRL M_LSHIFT K_EQUALS = M_LCTRL M_LSHIFT K_KP_PLUS
+M_LCTRL M_LSHIFT K_MINUS  = M_LCTRL M_LSHIFT K_KP_MINUS
+```
+
 S_ prefix is used to define keys by the scancode (use the above tool to find out scancodes). The format is as follows:
 
 ```
